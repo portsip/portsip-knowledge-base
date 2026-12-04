@@ -1,5 +1,16 @@
 # Summary of Changes
 
+### v22.9.2
+
+#### New Endpoints
+
+**Data Flow Analytics**
+
+* Added `<POST> /api/dataflow/analytics/calls/cdrs`: Retrieve all call logs for matching calls using the same filtering criteria as call history. Each matching call session is expanded into a flat `items` array containing detailed call records.
+* Added `<POST> /api/dataflow/analytics/calls/user/cdrs`: Retrieve call logs for calls involving the current user. Each matching call session is expanded into a flat `items` array containing detailed call records.&#x20;
+
+***
+
 ### v22.9.0
 
 #### New Endpoints

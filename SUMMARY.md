@@ -347,6 +347,19 @@
   * [User Manual for macOS](development-portsip/calling-apis/user-manual-for-macos.md)
 * [REST APIs](development-portsip/rest-apis/README.md)
   * [Summary of Changes](development-portsip/rest-apis/summary-of-changes.md)
+  * [Version 22.9.2](development-portsip/rest-apis/version-22.9.2/README.md)
+    * ```yaml
+      type: builtin:openapi
+      props:
+        models: true
+        downloadLink: true
+        grouping: by-operation
+      dependencies:
+        spec:
+          ref:
+            kind: openapi
+            spec: 22-9-2
+      ```
   * [Version 22.9](development-portsip/rest-apis/version-22.9/README.md)
     * ```yaml
       type: builtin:openapi

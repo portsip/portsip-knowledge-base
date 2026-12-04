@@ -5,7 +5,15 @@
 Please follow the [official upgrade guide](upgrade-to-the-latest-sbc-release.md) to upgrade your PortSIP SBC to the latest version.
 
 > **Important**\
-> Always back up your system and schedule a maintenance window before performing an upgrade.
+> Always back up your system and schedule a maintenance window before performing an upgrade.&#x20;
+
+### Version 11.2.11
+
+**Release Date:** December 4, 2026
+
+**Changes**
+
+* Updated the built-in PortSIP ONE WebRTC app with new features and improvements.
 
 ***
 
