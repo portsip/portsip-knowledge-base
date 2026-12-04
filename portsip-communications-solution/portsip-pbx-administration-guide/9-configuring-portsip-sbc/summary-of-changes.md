@@ -14,6 +14,7 @@ Please follow the [official upgrade guide](upgrade-to-the-latest-sbc-release.md)
 **Changes**
 
 * Updated the built-in PortSIP ONE WebRTC app with new features and improvements.
+* &#x20;Fixed an issue where the SBC failed to synchronize data with PortSIP PBX after the PBX token was configured.
 
 ***
 
