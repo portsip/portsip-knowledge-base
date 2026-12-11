@@ -7,6 +7,17 @@ Please follow the [official upgrade guide](upgrade-to-the-latest-sbc-release.md)
 > **Important**\
 > Always back up your system and schedule a maintenance window before performing an upgrade.&#x20;
 
+### Version 11.2.12
+
+**Release Date:** December 11, 2026
+
+**Changes**
+
+* Updated NGINX to **1.30.9**, addressing multiple security vulnerabilities (CVEs). For more information, see the [NGINX website](https://nginx.org/).
+* Fixed an issue where sending DTMF during an active call in PortSIP ONE for WebRTC could cause a loss of audio.
+
+***
+
 ### Version 11.2.11
 
 **Release Date:** December 4, 2026
