@@ -6,6 +6,10 @@ A **callback** allows callers to request a return call instead of waiting on hol
 
 By offering callbacks, customers can **retain their position in the queue** and receive a call back automatically when an agent becomes available.
 
+{% hint style="warning" %}
+Once a caller reaches the front of the queue and the PBX begins offering the call to agents, the caller can no longer request a callback.
+{% endhint %}
+
 <figure><img src="../../../.gitbook/assets/queue_back_1.png" alt=""><figcaption></figcaption></figure>
 
 ***
@@ -87,7 +91,11 @@ This is typically implemented through an **IVR option**, where the caller presse
 
 The primary purpose of Queue Exit Options is to **improve the caller experience**, reduce frustration during long wait times, and **lower call abandonment rates** by giving callers more control over how their call is handled.
 
-As the screenshot below, once the queue exit option is activated, the caller in the queue can press 8 to exit the queue that call will be forawrd to the ring group which extension number is 6000.
+{% hint style="warning" %}
+Once a caller reaches the front of the queue and the PBX begins offering the call to agents, the caller can no longer use the Queue Exit option.
+{% endhint %}
+
+As the screenshot below, once the queue exit option is activated, the caller in the queue can press 8 to exit the queue that call will be forwarded to the ring group whose extension number is 6000.
 
 <figure><img src="../../../.gitbook/assets/queue_feature_exit.png" alt=""><figcaption></figcaption></figure>
 
@@ -104,4 +112,3 @@ When a caller exits the queue, the call can be routed to one of the following **
 * **Ring Group**
 * **Extension**
 * **External Number**
-
