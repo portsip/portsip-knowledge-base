@@ -1,5 +1,13 @@
 # Summary of Changes
 
+### v22.9.4
+
+#### Updated Endpoints
+
+* Improved the `/api/sessions` endpoint to return the actual caller's phone number instead of the queue UUID when retrieving queue callback call information.
+
+***
+
 ### v22.9.2
 
 #### New Endpoints
