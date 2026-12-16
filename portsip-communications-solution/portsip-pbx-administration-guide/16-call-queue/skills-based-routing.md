@@ -120,6 +120,7 @@ PortSIP PBX supports multiple **skill-based routing strategies** within call que
 When adding agents to a queue, you assign a **skill level**:
 
 * Higher number = higher skill level
+* The skill level range is 1-100
 
 <figure><img src="../../../.gitbook/assets/skill_based_routing_1.png" alt=""><figcaption></figcaption></figure>
 
